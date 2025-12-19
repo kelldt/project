@@ -1,0 +1,257 @@
+
+
+.news-list,
+.news-grid {
+    display: grid;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.news-card {
+    background: rgba(18, 18, 18, 0.4);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 
+        0 8px 32px 0 rgba(0, 0, 0, 0.37),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    padding: 30px;
+    transition: all 0.3s ease;
+}
+
+.news-card:hover {
+    transform: translateX(10px);
+    border-color: rgba(91, 156, 255, 0.4);
+    box-shadow: 0 10px 30px rgba(91, 156, 255, 0.2);
+}
+
+.news-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    gap: 15px;
+}
+
+.news-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.news-date {
+    font-size: 13px;
+    color: #8a8e99;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.news-date i {
+    font-size: 16px;
+}
+
+.news-game-link {
+    font-size: 13px;
+    color: #5b9cff;
+    font-weight: 600;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.2s ease;
+}
+
+.news-game-link:hover {
+    color: #7eb4ff;
+    transform: translateX(3px);
+}
+
+.news-game-link i {
+    font-size: 16px;
+}
+
+.news-category {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+    border: 1px solid;
+}
+
+.category-update,
+.category-обновление {
+    background: rgba(255, 152, 0, 0.15);
+    color: #ff9800;
+    border-color: rgba(255, 152, 0, 0.3);
+}
+
+.category-esports,
+.category-киберспорт {
+    background: rgba(156, 39, 176, 0.15);
+    color: #ab47bc;
+    border-color: rgba(156, 39, 176, 0.3);
+}
+
+.category-news,
+.category-новость {
+    background: rgba(91, 156, 255, 0.15);
+    color: #5b9cff;
+    border-color: rgba(91, 156, 255, 0.3);
+}
+
+.category-announcement,
+.category-анонс {
+    background: rgba(76, 175, 80, 0.15);
+    color: #66bb6a;
+    border-color: rgba(76, 175, 80, 0.3);
+}
+
+.news-title {
+    font-size: 24px;
+    color: #fff;
+    margin-bottom: 15px;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.news-content {
+    font-size: 15px;
+    color: #b0b3b8;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.news-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.news-author {
+    font-size: 13px;
+    color: #8a8e99;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.news-author i {
+    font-size: 16px;
+    color: #5b9cff;
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.news-card {
+    animation: slideInLeft 0.5s ease forwards;
+}
+
+.news-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.news-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.news-card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.news-tag.release {
+    background: rgba(76, 175, 80, 0.2);
+    color: #4caf50;
+    border-color: rgba(76, 175, 80, 0.3);
+}
+
+.news-tag.update {
+    background: rgba(255, 152, 0, 0.2);
+    color: #ff9800;
+    border-color: rgba(255, 152, 0, 0.3);
+}
+
+@media (max-width: 1024px) {
+    .news-list {
+        gap: 20px;
+    }
+
+    .news-card {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 768px) {
+    .news-list {
+        gap: 15px;
+        margin-top: 30px;
+    }
+
+    .news-card {
+        padding: 20px;
+    }
+
+    .news-card:hover {
+        transform: translateX(5px);
+    }
+
+    .news-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .news-title {
+        font-size: 20px;
+    }
+
+    .news-content {
+        font-size: 14px;
+    }
+
+    .news-category {
+        padding: 5px 12px;
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .news-card {
+        padding: 15px;
+    }
+
+    .news-title {
+        font-size: 18px;
+    }
+
+    .news-content {
+        font-size: 13px;
+    }
+
+    .news-meta {
+        gap: 6px;
+    }
+
+    .news-date,
+    .news-game-link,
+    .news-author {
+        font-size: 12px;
+    }
+}
+

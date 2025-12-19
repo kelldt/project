@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameWiki - Профиль</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="../styles/common.css">
+    <link rel="stylesheet" href="../styles/themes.css">
+    <link rel="stylesheet" href="../styles/profile.css">
+</head>
+    <body>
+        <div class="burger-menu" id="burger-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        
+        <div class="menu-overlay" id="menu-overlay"></div>
+        
+        <div class="container">
+        <header class="vertical-header" id="vertical-header">
+            <div class="profile-section">
+                <a href="profile.html" class="icon-link active" title="Профиль">
+                    <i class='bx bx-user'></i>
+                </a>
+            </div>
+            
+            <nav class="icon-menu">
+                <a href="../index.html" class="icon-link" title="Главная">
+                    <i class='bx bx-home'></i>
+                </a>
+                <a href="news.html" class="icon-link" title="Новости">
+                    <i class='bx bx-news'></i>
+                </a>
+                <a href="favorites.html" class="icon-link" title="Избранное">
+                    <i class='bx bx-heart'></i>
+                </a>
+                <a href="settings.html" class="icon-link" title="Настройки">
+                    <i class='bx bx-cog'></i>
+                </a>
+            </nav>
+            
+            <div></div>
+        </header>
+
+                <main class="main-content">
+                    <section class="page-section">
+                        <div class="profile-container hidden" id="user-profile">
+                            <div class="profile-card">
+                                <div class="profile-header">
+                                    <div class="profile-avatar" id="profile-avatar">
+                                        <span id="avatar-letter">U</span>
+                                    </div>
+                                    <div class="profile-info">
+                                        <h1 id="profile-username">Пользователь</h1>
+                                        <p id="profile-email">user@example.com</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="profile-stats">
+                                    <div class="stat-item">
+                                        <i class='bx bx-game'></i>
+                                        <div class="stat-info">
+                                            <span class="stat-value">0</span>
+                                            <span class="stat-label">Игр в избранном</span>
+                                        </div>
+                                    </div>
+                                    <div class="stat-item">
+                                        <i class='bx bx-time'></i>
+                                        <div class="stat-info">
+                                            <span class="stat-value" id="member-since">Недавно</span>
+                                            <span class="stat-label">Дата регистрации</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="profile-actions">
+                                    <button class="logout-button" id="logout-btn">
+                                        <i class='bx bx-log-out'></i>
+                                        Выйти из аккаунта
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="auth-container" id="auth-container">
+                            <div class="auth-card" id="register-form">
+                                <div class="auth-header">
+                                    <h1>Регистрация</h1>
+                                    <p>Создайте аккаунт для доступа ко всем функциям GameWiki</p>
+                                </div>
+                                
+                                <form id="registerForm" class="auth-form">
+                                    <div class="form-group">
+                                        <label for="register-username">
+                                            <i class='bx bx-user'></i>
+                                            Логин
+                                        </label>
+                                        <input 
+                                            type="text" 
+                                            id="register-username" 
+                                            name="username" 
+                                            placeholder="Введите логин"
+                                            required
+                                            minlength="3"
+                                        >
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="register-email">
+                                            <i class='bx bx-envelope'></i>
+                                            Email
+                                        </label>
+                                        <input 
+                                            type="email" 
+                                            id="register-email" 
+                                            name="email" 
+                                            placeholder="example@email.com"
+                                            required
+                                        >
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="register-password">
+                                            <i class='bx bx-lock-alt'></i>
+                                            Пароль
+                                        </label>
+                                        <input 
+                                            type="password" 
+                                            id="register-password" 
+                                            name="password" 
+                                            placeholder="Введите пароль"
+                                            required
+                                            minlength="6"
+                                        >
+                                    </div>
+                                    
+                                    <button type="submit" class="auth-button">
+                                        <i class='bx bx-user-plus'></i>
+                                        Зарегистрироваться
+                                    </button>
+                                    
+                                    <div class="auth-switch">
+                                        <span>Уже есть аккаунт?</span>
+                                        <a href="#" id="show-login">Войти</a>
+                                    </div>
+                                </form>
+                                
+                                <div class="auth-message" id="register-message"></div>
+                            </div>
+                            
+                            <div class="auth-card hidden" id="login-form">
+                                <div class="auth-header">
+                                    <h1>Вход</h1>
+                                    <p>Войдите в свой аккаунт GameWiki</p>
+                                </div>
+                                
+                                <form id="loginForm" class="auth-form">
+                                    <div class="form-group">
+                                        <label for="login-username">
+                                            <i class='bx bx-user'></i>
+                                            Логин
+                                        </label>
+                                        <input 
+                                            type="text" 
+                                            id="login-username" 
+                                            name="username" 
+                                            placeholder="Введите логин"
+                                            required
+                                        >
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="login-password">
+                                            <i class='bx bx-lock-alt'></i>
+                                            Пароль
+                                        </label>
+                                        <input 
+                                            type="password" 
+                                            id="login-password" 
+                                            name="password" 
+                                            placeholder="Введите пароль"
+                                            required
+                                        >
+                                    </div>
+                                    
+                                    <button type="submit" class="auth-button">
+                                        <i class='bx bx-log-in'></i>
+                                        Войти
+                                    </button>
+                                    
+                                    <div class="auth-switch">
+                                        <span>Нет аккаунта?</span>
+                                        <a href="#" id="show-register">Зарегистрироваться</a>
+                                    </div>
+                                </form>
+                                
+                                <div class="auth-message" id="login-message"></div>
+                            </div>
+                        </div>
+                    </section>
+                </main>
+    </div>
+    
+            <script src="../scripts/theme-switcher.js"></script>
+            <script src="../scripts/mobile-menu.js"></script>
+            <script src="../scripts/smooth-navigation.js"></script>
+            <script src="../scripts/profile.js"></script>
+        </body>
+        </html>
+

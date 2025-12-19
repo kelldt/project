@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameWiki - Настройки</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="../styles/common.css">
+    <link rel="stylesheet" href="../styles/themes.css">
+    <link rel="stylesheet" href="../styles/settings.css">
+</head>
+    <body>
+        <div class="burger-menu" id="burger-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        
+        <div class="menu-overlay" id="menu-overlay"></div>
+        
+        <div class="container">
+            <header class="vertical-header" id="vertical-header">
+            <div class="profile-section">
+                <a href="profile.html" class="icon-link" title="Профиль">
+                    <i class='bx bx-user'></i>
+                </a>
+            </div>
+            
+            <nav class="icon-menu">
+                <a href="../index.html" class="icon-link" title="Главная">
+                    <i class='bx bx-home'></i>
+                </a>
+                <a href="news.html" class="icon-link" title="Новости">
+                    <i class='bx bx-news'></i>
+                </a>
+                <a href="favorites.html" class="icon-link" title="Избранное">
+                    <i class='bx bx-heart'></i>
+                </a>
+                <a href="settings.html" class="icon-link active" title="Настройки">
+                    <i class='bx bx-cog'></i>
+                </a>
+            </nav>
+            
+            <div></div>
+        </header>
+
+        <main class="main-content">
+            <section class="page-section">
+                <h1>Панель настроек</h1>
+                <p>Настройте параметры сайта и персонализируйте свой опыт использования GameWiki.</p>
+                
+                <div class="settings-container">
+                    <div class="settings-group">
+                        <h3><i class='bx bx-palette'></i> Внешний вид</h3>
+                        <div class="setting-item">
+                            <label>
+                                <span>Темная тема</span>
+                                <input type="checkbox" id="theme-toggle" checked>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    
+            <script src="../scripts/theme-switcher.js"></script>
+            <script src="../scripts/mobile-menu.js"></script>
+            <script src="../scripts/smooth-navigation.js"></script>
+        </body>
+        </html>

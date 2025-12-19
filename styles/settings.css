@@ -1,0 +1,186 @@
+
+
+.settings-container {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.settings-group {
+    background: linear-gradient(135deg, rgba(18, 18, 18, 0.9), rgba(30, 30, 30, 0.9));
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 30px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.settings-group:hover {
+    border-color: rgba(91, 156, 255, 0.3);
+}
+
+.settings-group h3 {
+    font-size: 22px;
+    color: #fff;
+    margin-bottom: 25px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.settings-group h3 i {
+    font-size: 28px;
+    color: #5b9cff;
+}
+
+.setting-item {
+    margin-bottom: 20px;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.setting-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.setting-item label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.setting-item span {
+    font-size: 16px;
+    color: #e0e0e0;
+    font-weight: 500;
+}
+
+.setting-item input[type="checkbox"] {
+    width: 60px;
+    height: 32px;
+    appearance: none;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 16px;
+    position: relative;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 
+        inset 0 2px 4px rgba(0, 0, 0, 0.2),
+        0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.setting-item input[type="checkbox"]::before {
+    content: '';
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ffffff 0%, #e0e0e0 100%);
+    top: 2px;
+    left: 2px;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 
+        0 2px 8px rgba(0, 0, 0, 0.3),
+        inset 0 -2px 4px rgba(0, 0, 0, 0.1),
+        inset 0 2px 4px rgba(255, 255, 255, 0.8);
+}
+
+.setting-item input[type="checkbox"]::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 16px;
+    background: linear-gradient(135deg, rgba(91, 156, 255, 0.3), rgba(91, 156, 255, 0.1));
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.setting-item input[type="checkbox"]:checked {
+    background: rgba(91, 156, 255, 0.2);
+    border-color: rgba(91, 156, 255, 0.5);
+    box-shadow: 
+        inset 0 2px 8px rgba(91, 156, 255, 0.3),
+        0 4px 20px rgba(91, 156, 255, 0.4),
+        0 0 30px rgba(91, 156, 255, 0.2);
+}
+
+.setting-item input[type="checkbox"]:checked::before {
+    transform: translateX(28px);
+    background: linear-gradient(135deg, #5b9cff 0%, #4a8fe8 100%);
+    box-shadow: 
+        0 2px 12px rgba(91, 156, 255, 0.6),
+        inset 0 -2px 4px rgba(0, 0, 0, 0.2),
+        inset 0 2px 4px rgba(255, 255, 255, 0.3);
+}
+
+.setting-item input[type="checkbox"]:checked::after {
+    opacity: 1;
+}
+
+.setting-item input[type="checkbox"]:hover {
+    border-color: rgba(91, 156, 255, 0.3);
+    transform: scale(1.02);
+}
+
+.setting-item input[type="text"],
+.setting-item input[type="email"],
+.setting-item select {
+    padding: 10px 15px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    color: #e0e0e0;
+    font-size: 15px;
+    font-family: 'Montserrat', sans-serif;
+    transition: all 0.3s ease;
+    min-width: 200px;
+}
+
+.setting-item input[type="text"]:focus,
+.setting-item input[type="email"]:focus,
+.setting-item select:focus {
+    outline: none;
+    border-color: #5b9cff;
+    background: rgba(91, 156, 255, 0.1);
+}
+
+.setting-item select {
+    cursor: pointer;
+}
+
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.settings-group {
+    animation: fadeInScale 0.5s ease forwards;
+}
+
+.settings-group:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.settings-group:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.settings-group:nth-child(3) {
+    animation-delay: 0.3s;
+}
+

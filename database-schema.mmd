@@ -1,0 +1,58 @@
+erDiagram
+    users {
+        INTEGER id PK
+        TEXT username
+        TEXT email
+        TEXT password
+        DATETIME created_at
+        DATETIME last_login
+    }
+    
+    games {
+        INTEGER id PK
+        TEXT title
+        TEXT description
+        TEXT full_description
+        TEXT genre
+        TEXT platform
+        DATE release_date
+        TEXT developer
+        TEXT publisher
+        REAL rating
+        TEXT image_url
+        DATETIME created_at
+    }
+    
+    favorites {
+        INTEGER id PK
+        INTEGER user_id FK
+        INTEGER game_id FK
+        DATETIME created_at
+    }
+    
+    user_ratings {
+        INTEGER id PK
+        INTEGER user_id FK
+        INTEGER game_id FK
+        INTEGER rating
+        DATETIME created_at
+        DATETIME updated_at
+    }
+    
+    news {
+        INTEGER id PK
+        TEXT title
+        TEXT content
+        TEXT category
+        TEXT author
+        DATE published_date
+        INTEGER game_id FK
+        DATETIME created_at
+    }
+    
+    users ||--o{ favorites
+    users ||--o{ user_ratings
+    games ||--o{ favorites
+    games ||--o{ user_ratings
+    games ||--o{ news
+

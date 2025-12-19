@@ -1,0 +1,26 @@
+[2025-12-18T15:42:16.271Z] [INFO] [DATABASE] База данных загружена из файла | Data: {"path":"C:\\Users\\rimos\\Desktop\\практики\\курсач\\db\\gamewiki.db"}
+[2025-12-18T15:42:16.295Z] [INFO] [DATABASE] Таблицы избранного и рейтингов созданы/проверены
+[2025-12-18T15:53:09.030Z] [INFO] [DATABASE] База данных загружена из файла | Data: {"path":"C:\\Users\\rimos\\Desktop\\практики\\курсач\\db\\gamewiki.db"}
+[2025-12-18T15:53:09.054Z] [INFO] [DATABASE] Таблицы избранного и рейтингов созданы/проверены
+[2025-12-18T15:53:09.058Z] [WARN] [SERVER] Порт 3000 уже занят, пробуем порт 3001
+[2025-12-18T15:53:09.063Z] [INFO] [SERVER] GameWiki Server Started | Data: {"port":3001,"originalPort":3000,"url":"http://localhost:3001"}
+[2025-12-18T15:56:26.679Z] [INFO] [REQUEST] GET /favicon.ico 404 3ms | Data: {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","referer":"http://localhost:3001/"}
+[2025-12-18T15:59:09.671Z] [INFO] [DATABASE] База данных сохранена
+[2025-12-18T15:59:09.672Z] [INFO] [SERVER] Сервер остановлен по сигналу SIGINT
+[2025-12-18T15:59:24.496Z] [INFO] [DATABASE] База данных загружена из файла | Data: {"path":"C:\\Users\\rimos\\Desktop\\практики\\курсач\\db\\gamewiki.db"}
+[2025-12-18T15:59:24.522Z] [INFO] [DATABASE] Таблицы избранного и рейтингов созданы/проверены
+[2025-12-18T15:59:24.526Z] [WARN] [SERVER] Порт 3000 уже занят, пробуем порт 3001
+[2025-12-18T15:59:24.530Z] [INFO] [SERVER] GameWiki Server Started | Data: {"port":3001,"originalPort":3000,"url":"http://localhost:3001"}
+[2025-12-18T16:01:11.739Z] [INFO] [LOGS] Просмотр логов администратором
+[2025-12-18T16:01:11.745Z] [INFO] [REQUEST] GET /api/logs 200 7ms | Data: {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","referer":"direct"}
+[2025-12-18T16:03:28.982Z] [INFO] [LOGS] Просмотр логов администратором
+[2025-12-18T16:03:28.984Z] [INFO] [REQUEST] GET /api/logs 200 2ms | Data: {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","referer":"direct"}
+[2025-12-18T16:04:11.564Z] [INFO] [DATABASE] База данных сохранена
+[2025-12-18T16:04:11.565Z] [INFO] [SERVER] Сервер остановлен по сигналу SIGINT
+[2025-12-18T16:04:46.499Z] [INFO] [DATABASE] База данных загружена из файла | Data: {"path":"C:\\Users\\rimos\\Desktop\\практики\\курсач\\db\\gamewiki.db"}
+[2025-12-18T16:04:46.524Z] [INFO] [DATABASE] Таблицы избранного и рейтингов созданы/проверены
+[2025-12-18T16:04:46.530Z] [WARN] [SERVER] Порт 3000 уже занят, пробуем порт 3001
+[2025-12-18T16:04:46.533Z] [INFO] [SERVER] GameWiki Server Started | Data: {"port":3001,"originalPort":3000,"url":"http://localhost:3001"}
+[2025-12-18T16:06:13.781Z] [INFO] [LOGS] Просмотр логов администратором
+[2025-12-18T16:06:13.785Z] [INFO] [REQUEST] GET /api/logs 200 5ms | Data: {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","referer":"direct"}
+
